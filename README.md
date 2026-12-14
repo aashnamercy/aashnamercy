@@ -69,5 +69,3 @@ English · Hindi · Malayalam
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashna-mercy)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aashnamercy@gmail.com)
-
-I'm always glad to connect with people building in maritime tech, climate and decarbonisation, or product.
